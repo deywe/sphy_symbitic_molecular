@@ -40,19 +40,15 @@ Let $\mathcal{G}_0 = (\mathcal{A}, \mathcal{B})$ be the initial molecular geomet
 
 2. **4D Temporal Evolution:** At each step, a nonlinear, deterministic operator $\Phi_\Theta$ (parameterized by the secret set $\Theta$) updates the molecular state:
 
-   $$\mathbf{S}_{t} = \Phi_{\Theta}(\mathbf{S}_{t-1}, t)$$
+  $$\mathbf{S}_t = \Phi_{\Theta}(\mathbf{S}_{t-1}, t)$$
 
 3. **Observable Projection:** An output operator $\mathcal{O}$ extracts the dynamic three-dimensional coordinates, bond dynamics, and visual modulation factors that comprise the public frame $\mathbf{F}_t$:
 
-   $$
-   \mathbf{F}_t = \mathcal{O}(\mathbf{S}_t)
-   $$
+   $$\mathbf{F}_t = \mathcal{O}(\mathbf{S}_t)$$
 
 4. **Integrity Chaining:** Each emitted frame is linked to the previous state via a one-way cryptographic hash function $H$ (SHA-256), forming an immutable ledger:
 
-   $$
-   h_t = H(h_{t-1} \parallel t \parallel \mathbf{F}_t)
-   $$
+   $$h_t = H(h_{t-1} \parallel t \parallel \mathbf{F}_t)$$
 
 The user and external auditor consume only the pair $(\mathbf{F}_t, h_t)$. Because $\Phi_\Theta$ remains encapsulated, the model guarantees reproducibility and forensic verifiability while keeping the mathematical core protected.
 
