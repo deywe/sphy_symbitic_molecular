@@ -36,9 +36,7 @@ Let $\mathcal{G}_0 = (\mathcal{A}, \mathcal{B})$ be the initial molecular geomet
 
 1. **State Initialization:** A proprietary mapping operator $\mathcal{I}$ projects the static geometry into the dynamic state space:
 
-   $$
-   \mathbf{S}_0 = \mathcal{I}(\mathcal{G}_0)
-   $$
+   $$\mathbf{S}_0 = \mathcal{I}(\mathcal{G}_0)$$
 
 2. **4D Temporal Evolution:** At each step, a nonlinear, deterministic operator $\Phi_\Theta$ (parameterized by the secret set $\Theta$) updates the molecular state:
 
