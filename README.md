@@ -40,7 +40,7 @@ Let $\mathcal{G}_0 = (\mathcal{A}, \mathcal{B})$ be the initial molecular geomet
 
 2. **4D Temporal Evolution:** At each step, a nonlinear, deterministic operator $\Phi_\Theta$ (parameterized by the secret set $\Theta$) updates the molecular state:
 
-  $$\mathbf{S}_t = \Phi_{\Theta}(\mathbf{S}_{t-1}, t)$$
+   $$\mathbf{S}_t = \Phi_{\Theta}(\mathbf{S}_{t-1}, t)$$
 
 3. **Observable Projection:** An output operator $\mathcal{O}$ extracts the dynamic three-dimensional coordinates, bond dynamics, and visual modulation factors that comprise the public frame $\mathbf{F}_t$:
 
@@ -60,10 +60,10 @@ This repository provides the standalone forensic auditor, executive documentatio
 
 ### Root Files
 
-* `forensic.html` — Standalone, client-side forensic viewer and SHA-256 chain auditor.
-* `SPHY Molecular Engine - Executive Documentation.pdf` — Official executive and architectural specification.
-* `MoleculesA.zip` — Compressed archive containing the first batch of molecular ledgers (14 files).
-* `MoleculesB.zip` — Compressed archive containing the second batch of molecular ledgers (13 files).
+- `forensic.html` — Standalone, client-side forensic viewer and SHA-256 chain auditor.
+- `SPHY Molecular Engine - Executive Documentation.pdf` — Official executive and architectural specification.
+- `MoleculesA.zip` — Compressed archive containing the first batch of molecular ledgers (14 files).
+- `MoleculesB.zip` — Compressed archive containing the second batch of molecular ledgers (13 files).
 
 ### Archive Contents
 
@@ -99,7 +99,6 @@ This repository provides the standalone forensic auditor, executive documentatio
         ├── sphy_tris_bipiridina_rutenio_ledger.parquet
         ├── sphy_vancomicina_ledger.parquet
         └── sphy_vitamina_b12_ledger.parquet
-```
 
 ---
 
