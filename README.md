@@ -40,7 +40,9 @@ Let $\mathcal{G}_0 = (\mathcal{A}, \mathcal{B})$ be the initial molecular geomet
 
 2. **4D Temporal Evolution:** At each step, a nonlinear, deterministic operator $\Phi_\Theta$ (parameterized by the secret set $\Theta$) updates the molecular state:
 
-   $$\mathbf{S}_t = \Phi_{\Theta}(\mathbf{S}_{t-1}, t)$$
+   $$
+   \mathbf{S}_t = \Phi_{\Theta}(\mathbf{S}_{t-1}, t)
+   $$
 
 3. **Observable Projection:** An output operator $\mathcal{O}$ extracts the dynamic three-dimensional coordinates, bond dynamics, and visual modulation factors that comprise the public frame $\mathbf{F}_t$:
 
